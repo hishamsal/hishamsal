@@ -29,8 +29,8 @@ A production React Native app that:
 [**View Repository →**](https://github.com/hishamsal/ECWian)
 
 ### 📫 Connect With Me
-- 📧 Email: hishamsal@proton.me(mailto:hishamsal@proton.me)
-- 💼 LinkedIn: hishamsal(https://www.linkedin.com/in/hishamsal1/)
+- 📧 Email: hishamsal@proton.me
+- 💼 LinkedIn: https://www.linkedin.com/in/hishamsal1/
 
 ---
 ![Hisham's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hishamsal&show_icons=true&theme=radical)
