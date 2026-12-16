@@ -1,36 +1,30 @@
-### Hi there 👋 I'm Hisham 
+# Hi, I'm Hisham 👋
 
-🎓 Electrical & Computer Science Student | Mobile Developer | Problem Solver  
-📍 Chennai, India
+I'm an Electrical and Computer Science student in Chennai, India. I build mobile apps for students and contribute tests, examples and bug fixes to open-source projects.
 
-### About Me
-- 🔭 Currently building student-focused mobile apps that solve real campus problems
-- 🌱 Learning React Native, system design, and full-stack architecture
-- ⚡ Fun fact: Built an app that 100+ classmates use daily to track attendance and plan study schedules
-- 💬 Ask me about React Native, reverse-engineering legacy systems, or mobile UX
+## [ECWian](https://github.com/hishamsal/ECWian) · Attendance companion
 
-### 🔥 Featured Project: ECWian
-**Unofficial Attendance Companion for Ethiraj College Students**
+I built ECWian to help students at Ethiraj College see how missing a class would affect their attendance. More than 100 classmates have used it.
 
-A production React Native app that:
-- Auto-syncs attendance from the college's legacy iBoss ExtJS portal
-- Calculates skip limits and buffer in real-time with progress rings
-- Tracks exams (CA1/CA2/Semester) with countdown timers
-- Works offline with intelligent session persistence
-- Serves 100+ daily active users across campus
+The app syncs with the college's iBoss portal, shows attendance margins with progress rings and tracks upcoming exams. Students can check their last synced data offline.
 
-**Tech Stack:** React Native + Expo + WebView bridge + AsyncStorage + EAS Build  
-**Key Challenges Solved:**
-- Reverse-engineered a legacy vendor portal with hidden security tokens
-- Built a 4-strategy login engine for real-world auth edge cases
-- Created a custom Android manifest plugin to handle cleartext HTTP
-- Implemented session survivor detection for edge-case logouts
+**Built with** React Native, Expo, a WebView bridge, AsyncStorage and EAS Build.
 
-[**View Repository →**](https://github.com/hishamsal/ECWian)
+## Selected open-source work
 
-### 📫 Connect With Me
-- 📧 Email: hishamsal@proton.me
-- 💼 LinkedIn: https://www.linkedin.com/in/hishamsal1/
+### Merged contributions
 
----
-![Hisham's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hishamsal&show_icons=true&theme=radical)
+- **API Budget Guard** — [Tested exact USD conversions down to a millionth of a dollar](https://github.com/NewFlipper/api-budget-guard/pull/56) and added examples for [asyncio and Flask workers](https://github.com/NewFlipper/api-budget-guard/pull/57) and [reserving budget before an OpenAI SDK call](https://github.com/NewFlipper/api-budget-guard/pull/58).
+- **AI Benchmarks** — [Linked the official Mu-SHROOM dataset and evaluation code](https://github.com/FrontierMiningAI/ai-benchmarks/pull/9) so readers can find the data and scorer together.
+
+### Open pull requests
+
+- **[fast-csv](https://github.com/C2FO/fast-csv/pull/1354)** — Preserve every field when a headerless CSV row has more key-value pairs than the first row.
+- **[D3 Array](https://github.com/d3/d3-array/pull/323)** — Prevent arithmetic overflow from producing an invalid histogram bin count for large finite inputs.
+- **[date-fns TZ](https://github.com/date-fns/tz/pull/86)** — Make invalid dates safe to print while preserving the error for ISO serialization.
+
+[All merged contributions](https://github.com/pulls?q=is%3Apr+author%3Ahishamsal+is%3Amerged) · [Open pull requests](https://github.com/pulls?q=is%3Apr+author%3Ahishamsal+is%3Aopen)
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/hishamsal1/) · [Email](mailto:hishamsal@proton.me)
