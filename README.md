@@ -20,6 +20,8 @@ The app syncs with the college's iBoss portal, shows attendance margins with pro
 
 ### Open pull requests
 
+- **[ml-pca](https://github.com/mljs/pca/pull/45)** — Restore constant features when reversing a scaled PCA transform. Tested reconstruction on Iris data before and after saving and reloading the model.
+- **[geokdbush](https://github.com/mourner/geokdbush/pull/27)** — Keep global searches from losing cities as the radius grows. Checked results against an independent spherical distance calculation.
 - **[D3 Array](https://github.com/d3/d3-array/pull/323)** — Prevent arithmetic overflow from producing an invalid histogram bin count for large finite inputs.
 - **[date-fns TZ](https://github.com/date-fns/tz/pull/86)** — Make invalid dates safe to print while preserving the error for ISO serialization.
 
