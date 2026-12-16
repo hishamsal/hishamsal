@@ -14,12 +14,12 @@ The app syncs with the college's iBoss portal, shows attendance margins with pro
 
 ### Merged contributions
 
+- **[fast-csv](https://github.com/C2FO/fast-csv/pull/1354)** — Fixed a bug that silently dropped fields from wider rows and padded shorter rows when exporting key-value pairs without headers. Added regression tests for varying row widths, duplicate keys and explicit headers.
 - **API Budget Guard** — [Tested exact USD conversions down to a millionth of a dollar](https://github.com/NewFlipper/api-budget-guard/pull/56) and added examples for [asyncio and Flask workers](https://github.com/NewFlipper/api-budget-guard/pull/57) and [reserving budget before an OpenAI SDK call](https://github.com/NewFlipper/api-budget-guard/pull/58).
 - **AI Benchmarks** — [Linked the official Mu-SHROOM dataset and evaluation code](https://github.com/FrontierMiningAI/ai-benchmarks/pull/9) so readers can find the data and scorer together.
 
 ### Open pull requests
 
-- **[fast-csv](https://github.com/C2FO/fast-csv/pull/1354)** — Preserve every field when a headerless CSV row has more key-value pairs than the first row.
 - **[D3 Array](https://github.com/d3/d3-array/pull/323)** — Prevent arithmetic overflow from producing an invalid histogram bin count for large finite inputs.
 - **[date-fns TZ](https://github.com/date-fns/tz/pull/86)** — Make invalid dates safe to print while preserving the error for ISO serialization.
 
