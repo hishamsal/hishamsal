@@ -20,6 +20,8 @@ The app syncs with the college's iBoss portal, shows attendance margins with pro
 
 ### Open pull requests
 
+- **[ML.js Decision Trees](https://github.com/mljs/decision-tree-cart/pull/23)** — Keep training row order from hiding valid splits when feature values repeat. Added classification and regression tests.
+- **[MessagePack](https://github.com/msgpack/msgpack-javascript/pull/311)** — Reject invalid dates before they silently become the Unix epoch. Tested that the encoder can still handle a valid date after an error.
 - **[Graphlib](https://github.com/dagrejs/graphlib/pull/278)** — Speed up incident edge lookups by scanning adjacency maps directly. Checked edge order and filtering against the original implementation on three network datasets.
 - **[ml-pca](https://github.com/mljs/pca/pull/45)** — Restore constant features when reversing a scaled PCA transform. Tested reconstruction on Iris data before and after saving and reloading the model.
 - **[geokdbush](https://github.com/mourner/geokdbush/pull/27)** — Keep global searches from losing cities as the radius grows. Checked results against an independent spherical distance calculation.
