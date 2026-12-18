@@ -20,6 +20,7 @@ The app syncs with the college's iBoss portal, shows attendance margins with pro
 
 ### Open pull requests
 
+- **[ML.js Matrix](https://github.com/mljs/matrix/pull/231)** — Scale values before squaring to avoid intermediate overflow and underflow in the Frobenius norm. Checked the result against `Math.hypot` on rescaled Iris data.
 - **[ML.js Decision Trees](https://github.com/mljs/decision-tree-cart/pull/23)** — Keep training row order from hiding valid splits when feature values repeat. Added classification and regression tests.
 - **[MessagePack](https://github.com/msgpack/msgpack-javascript/pull/311)** — Reject invalid dates before they silently become the Unix epoch. Tested that the encoder can still handle a valid date after an error.
 - **[Graphlib](https://github.com/dagrejs/graphlib/pull/278)** — Speed up incident edge lookups by scanning adjacency maps directly. Checked edge order and filtering against the original implementation on three network datasets.
