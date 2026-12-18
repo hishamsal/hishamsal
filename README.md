@@ -14,12 +14,14 @@ The app syncs with the college's iBoss portal, shows attendance margins with pro
 
 ### Merged contributions
 
+- **[Pillow](https://github.com/python-pillow/Pillow/pull/10899)** — Fixed incorrect pixel values when libtiff decodes signed 32-bit TIFF images whose byte order differs from the host’s.
 - **[fast-csv](https://github.com/C2FO/fast-csv/pull/1354)** — Fixed a bug that silently dropped fields from wider rows and padded shorter rows when exporting key-value pairs without headers. Added regression tests for varying row widths, duplicate keys and explicit headers.
 - **API Budget Guard** — [Tested exact USD conversions down to a millionth of a dollar](https://github.com/NewFlipper/api-budget-guard/pull/56) and added examples for [asyncio and Flask workers](https://github.com/NewFlipper/api-budget-guard/pull/57) and [reserving budget before an OpenAI SDK call](https://github.com/NewFlipper/api-budget-guard/pull/58).
 - **AI Benchmarks** — [Linked the official Mu-SHROOM dataset and evaluation code](https://github.com/FrontierMiningAI/ai-benchmarks/pull/9) so readers can find the data and scorer together.
 
 ### Open pull requests
 
+- **[Babel](https://github.com/python-babel/babel/pull/1602)** — Cache raw and inherited locale data separately so loading one cannot change the other. Added regression tests for both load orders and cache clearing.
 - **[ML.js Matrix](https://github.com/mljs/matrix/pull/231)** — Scale values before squaring to avoid intermediate overflow and underflow in the Frobenius norm. Checked the result against `Math.hypot` on rescaled Iris data.
 - **[ML.js Decision Trees](https://github.com/mljs/decision-tree-cart/pull/23)** — Keep training row order from hiding valid splits when feature values repeat. Added classification and regression tests.
 - **[MessagePack](https://github.com/msgpack/msgpack-javascript/pull/311)** — Reject invalid dates before they silently become the Unix epoch. Tested that the encoder can still handle a valid date after an error.
