@@ -22,11 +22,10 @@ The app syncs with the college's iBoss portal, shows attendance margins with pro
 ### Open pull requests
 
 - **[Babel](https://github.com/python-babel/babel/pull/1602)** — Cache raw and inherited locale data separately so loading one cannot change the other. Added regression tests for both load orders and cache clearing.
-- **[ML.js Matrix](https://github.com/mljs/matrix/pull/231)** — Scale values before squaring to avoid intermediate overflow and underflow in the Frobenius norm. Checked the result against `Math.hypot` on rescaled Iris data.
-- **[ML.js Decision Trees](https://github.com/mljs/decision-tree-cart/pull/23)** — Keep training row order from hiding valid splits when feature values repeat. Added classification and regression tests.
+- **[Mapbox GeoJSON-VT](https://github.com/mapbox/geojson-vt/pull/199)** — Calculate polygon area relative to the first vertex so rounding errors don’t erase small polygons. Added a regression test for both winding directions.
+- **[Mapbox Supercluster](https://github.com/mapbox/supercluster/pull/267)** — Release old cluster properties when reloading a dataset. Tested that tiles match a fresh index and that loading an empty dataset clears the stored properties.
 - **[MessagePack](https://github.com/msgpack/msgpack-javascript/pull/311)** — Reject invalid dates before they silently become the Unix epoch. Tested that the encoder can still handle a valid date after an error.
 - **[Graphlib](https://github.com/dagrejs/graphlib/pull/278)** — Speed up incident edge lookups by scanning adjacency maps directly. Checked edge order and filtering against the original implementation on three network datasets.
-- **[ml-pca](https://github.com/mljs/pca/pull/45)** — Restore constant features when reversing a scaled PCA transform. Tested reconstruction on Iris data before and after saving and reloading the model.
 - **[geokdbush](https://github.com/mourner/geokdbush/pull/27)** — Keep global searches from losing cities as the radius grows. Checked results against an independent spherical distance calculation.
 - **[D3 Array](https://github.com/d3/d3-array/pull/323)** — Prevent arithmetic overflow from producing an invalid histogram bin count for large finite inputs.
 - **[date-fns TZ](https://github.com/date-fns/tz/pull/86)** — Make invalid dates safe to print while preserving the error for ISO serialization.
