@@ -21,6 +21,7 @@ The app syncs with the college's iBoss portal, shows attendance margins with pro
 
 ### Open pull requests
 
+- **[pydicom](https://github.com/pydicom/pydicom/pull/2458)** (draft) — Prevent a second RGB conversion from changing colours in subsampled JPEG 2000 images. Added regression tests for Pillow and pylibjpeg, including images with full-resolution chroma.
 - **[Babel](https://github.com/python-babel/babel/pull/1602)** — Cache raw and inherited locale data separately so loading one cannot change the other. Added regression tests for both load orders and cache clearing.
 - **[Mapbox GeoJSON-VT](https://github.com/mapbox/geojson-vt/pull/199)** — Calculate polygon area relative to the first vertex so rounding errors don’t erase small polygons. Added a regression test for both winding directions.
 - **[Mapbox Supercluster](https://github.com/mapbox/supercluster/pull/267)** — Release old cluster properties when reloading a dataset. Tested that tiles match a fresh index and that loading an empty dataset clears the stored properties.
