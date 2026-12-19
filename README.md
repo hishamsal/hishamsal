@@ -15,15 +15,17 @@ The app syncs with the college's iBoss portal, shows attendance margins with pro
 ### Merged contributions
 
 - **[Pillow](https://github.com/python-pillow/Pillow/pull/10899)** — Fixed incorrect pixel values when libtiff decodes signed 32-bit TIFF images whose byte order differs from the host’s.
+- **[Mapbox GeoJSON-VT](https://github.com/mapbox/geojson-vt/pull/199)** — Calculated polygon area relative to the first vertex so rounding errors don’t erase small polygons. Added a regression test for both winding directions.
 - **[fast-csv](https://github.com/C2FO/fast-csv/pull/1354)** — Fixed a bug that silently dropped fields from wider rows and padded shorter rows when exporting key-value pairs without headers. Added regression tests for varying row widths, duplicate keys and explicit headers.
 - **API Budget Guard** — [Tested exact USD conversions down to a millionth of a dollar](https://github.com/NewFlipper/api-budget-guard/pull/56) and added examples for [asyncio and Flask workers](https://github.com/NewFlipper/api-budget-guard/pull/57) and [reserving budget before an OpenAI SDK call](https://github.com/NewFlipper/api-budget-guard/pull/58).
 - **AI Benchmarks** — [Linked the official Mu-SHROOM dataset and evaluation code](https://github.com/FrontierMiningAI/ai-benchmarks/pull/9) so readers can find the data and scorer together.
 
 ### Open pull requests
 
+- **[SciPy](https://github.com/scipy/scipy/pull/27291)** — Speed up ridge matching in `find_peaks_cwt` by choosing a search strategy for each row. Added regression tests for ties, gaps and strict local maxima.
+- **[python-control](https://github.com/python-control/python-control/pull/1285)** — Preserve input and output channels when reconstructing models from transposed impulse responses. Correct direct feedthrough scaling for unit-area impulses and test both fixes.
 - **[pydicom](https://github.com/pydicom/pydicom/pull/2458)** (draft) — Prevent a second RGB conversion from changing colours in subsampled JPEG 2000 images. Added regression tests for Pillow and pylibjpeg, including images with full-resolution chroma.
 - **[Babel](https://github.com/python-babel/babel/pull/1602)** — Cache raw and inherited locale data separately so loading one cannot change the other. Added regression tests for both load orders and cache clearing.
-- **[Mapbox GeoJSON-VT](https://github.com/mapbox/geojson-vt/pull/199)** — Calculate polygon area relative to the first vertex so rounding errors don’t erase small polygons. Added a regression test for both winding directions.
 - **[Mapbox Supercluster](https://github.com/mapbox/supercluster/pull/267)** — Release old cluster properties when reloading a dataset. Tested that tiles match a fresh index and that loading an empty dataset clears the stored properties.
 - **[MessagePack](https://github.com/msgpack/msgpack-javascript/pull/311)** — Reject invalid dates before they silently become the Unix epoch. Tested that the encoder can still handle a valid date after an error.
 - **[Graphlib](https://github.com/dagrejs/graphlib/pull/278)** — Speed up incident edge lookups by scanning adjacency maps directly. Checked edge order and filtering against the original implementation on three network datasets.
