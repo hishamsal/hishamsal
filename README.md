@@ -22,9 +22,9 @@ The app syncs with the college's iBoss portal, shows attendance margins with pro
 
 ### Open pull requests
 
-- **[SciPy](https://github.com/scipy/scipy/pull/27291)** — Speed up ridge matching in `find_peaks_cwt` by choosing a search strategy for each row. Added regression tests for ties, gaps and strict local maxima.
 - **[python-control](https://github.com/python-control/python-control/pull/1285)** — Preserve input and output channels when reconstructing models from transposed impulse responses. Correct direct feedthrough scaling for unit-area impulses and test both fixes.
-- **[pydicom](https://github.com/pydicom/pydicom/pull/2458)** (draft) — Prevent a second RGB conversion from changing colours in subsampled JPEG 2000 images. Added regression tests for Pillow and pylibjpeg, including images with full-resolution chroma.
+- **[pydicom](https://github.com/pydicom/pydicom/pull/2458)** — Prevent a second RGB conversion from changing colours in subsampled JPEG 2000 images. Added regression tests for Pillow and pylibjpeg, including images with full-resolution chroma.
+- **[Pygments](https://github.com/pygments/pygments/pull/3649)** — Preserve the final line of SQLite console sessions without a trailing newline and report token positions relative to the full session. Added regression tests for both cases.
 - **[Babel](https://github.com/python-babel/babel/pull/1602)** — Cache raw and inherited locale data separately so loading one cannot change the other. Added regression tests for both load orders and cache clearing.
 - **[Mapbox Supercluster](https://github.com/mapbox/supercluster/pull/267)** — Release old cluster properties when reloading a dataset. Tested that tiles match a fresh index and that loading an empty dataset clears the stored properties.
 - **[MessagePack](https://github.com/msgpack/msgpack-javascript/pull/311)** — Reject invalid dates before they silently become the Unix epoch. Tested that the encoder can still handle a valid date after an error.
