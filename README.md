@@ -17,6 +17,7 @@ The app syncs with the college's iBoss portal, shows attendance margins with pro
 - **[Pillow](https://github.com/python-pillow/Pillow/pull/10899)** — Fixed incorrect pixel values when libtiff decodes signed 32-bit TIFF images whose byte order differs from the host’s.
 - **[Mapbox GeoJSON-VT](https://github.com/mapbox/geojson-vt/pull/199)** — Calculated polygon area relative to the first vertex so rounding errors don’t erase small polygons. Added a regression test for both winding directions.
 - **[fast-csv](https://github.com/C2FO/fast-csv/pull/1354)** — Fixed a bug that silently dropped fields from wider rows and padded shorter rows when exporting key-value pairs without headers. Added regression tests for varying row widths, duplicate keys and explicit headers.
+- **[Pygments](https://github.com/pygments/pygments/pull/3610)** — Fixed syntax highlighting for JavaScript and TypeScript private identifiers such as `#$count` and `#π`. Added regression tests for both languages.
 - **API Budget Guard** — [Tested exact USD conversions down to a millionth of a dollar](https://github.com/NewFlipper/api-budget-guard/pull/56) and added examples for [asyncio and Flask workers](https://github.com/NewFlipper/api-budget-guard/pull/57) and [reserving budget before an OpenAI SDK call](https://github.com/NewFlipper/api-budget-guard/pull/58).
 - **AI Benchmarks** — [Linked the official Mu-SHROOM dataset and evaluation code](https://github.com/FrontierMiningAI/ai-benchmarks/pull/9) so readers can find the data and scorer together.
 
